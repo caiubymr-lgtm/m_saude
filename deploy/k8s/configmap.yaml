@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: m-saude-api
+  namespace: m-saude
+data:
+  M_SAUDE_ADDR: ":8080"
+  M_SAUDE_DATA_DIR: "/var/lib/m-saude"
+  M_SAUDE_PUBLIC_BASE_URL: "https://api.example.com"
+  M_SAUDE_REQUIRE_TLS: "true"
+  M_SAUDE_MAX_UPLOAD_BYTES: "15728640"
+  M_SAUDE_MAX_SHARE_TTL: "72h"
+  M_SAUDE_OCR_TIMEOUT: "30s"
+  M_SAUDE_ALLOWED_MIMES: "image/jpeg,image/png,image/tiff,image/webp,application/pdf"

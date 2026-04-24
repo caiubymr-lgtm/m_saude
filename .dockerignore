@@ -1,0 +1,7 @@
+.git
+data
+dist
+.env
+README.md
+docs
+deploy
